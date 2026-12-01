@@ -13,18 +13,21 @@ private:
 
 public:
     // Question 2
-    /// @brief Affecte la coordonnée X du sommet supérieur gauche
-    /// @param[in] sx1 Nouvelle coordonnée X
     void Setsx(int sx1);
-
-    /// @brief Affecte la coordonnée Y du sommet supérieur gauche
-    /// @param[in] sy1 Nouvelle coordonnée Y
     void Setsy(int sy1);
-
-    /// @brief Affecte la longueur du côté du carré
-    /// @param[in] cote1 Nouvelle longueur du côté
     void Setcote(int cote1);
-
-    /// @brief Affiche les caractéristiques du carré sur la console
     void Afficher();
+
+    // Question 3
+    /// @brief Retourne la coordonnée X du sommet supérieur gauche
+    /// @return sx
+    int Getsx();
+
+    /// @brief Retourne la coordonnée Y du sommet supérieur gauche
+    /// @return sy
+    int Getsy();
+
+    /// @brief Retourne la longueur du côté du carré
+    /// @return cote
+    int GetCote();
 };

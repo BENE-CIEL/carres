@@ -9,12 +9,15 @@
 using namespace std;
 
 int main() {
-    // Question 2 : Test des méthodes Set et Afficher
+    // Question 2
     CCarre c1;
     c1.Setsx(10);
     c1.Setsy(20);
     c1.Setcote(50);
     c1.Afficher();
+
+    // Question 3 : Test des méthodes Get
+    cout << "Verification Get -> sx=" << c1.Getsx() << ", sy=" << c1.Getsy() << ", cote=" << c1.GetCote() << endl;
 
     return 0;
 }

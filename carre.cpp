@@ -16,3 +16,8 @@ void CCarre::Setcote(int cote1) { cote = cote1; }
 void CCarre::Afficher() {
     cout << "Carre -> sx: " << sx << " | sy: " << sy << " | cote: " << cote << endl;
 }
+
+// Question 3
+int CCarre::Getsx() { return sx; }
+int CCarre::Getsy() { return sy; }
+int CCarre::GetCote() { return cote; }
