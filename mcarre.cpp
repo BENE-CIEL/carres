@@ -24,9 +24,19 @@ int main() {
     c1.Deplacer('e', 5);
     c1.Afficher();
 
-    // Question 5 : Test surcharge Deplacer
+    // Question 5
     c1.Deplacer(-10, 25);
     c1.Afficher();
+
+    // Question 6 : Tableau de 4 carrés
+    cout << "\n--- Tableau de 4 carres ---" << endl;
+    CCarre tabCarres[4];
+    for (int i = 0; i < 4; i++) {
+        tabCarres[i].Setsx(i * 20);
+        tabCarres[i].Setsy(i * 30);
+        tabCarres[i].Setcote(10 + i * 5);
+        tabCarres[i].Afficher();
+    }
 
     return 0;
 }
