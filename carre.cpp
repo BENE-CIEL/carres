@@ -21,3 +21,13 @@ void CCarre::Afficher() {
 int CCarre::Getsx() { return sx; }
 int CCarre::Getsy() { return sy; }
 int CCarre::GetCote() { return cote; }
+
+// Question 4
+void CCarre::Deplacer(char direction, int saut) {
+    switch (direction) {
+    case 'n': sy -= saut; break;
+    case 's': sy += saut; break;
+    case 'o': sx -= saut; break;
+    case 'e': sx += saut; break;
+    }
+}

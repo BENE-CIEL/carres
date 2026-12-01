@@ -19,15 +19,13 @@ public:
     void Afficher();
 
     // Question 3
-    /// @brief Retourne la coordonnée X du sommet supérieur gauche
-    /// @return sx
     int Getsx();
-
-    /// @brief Retourne la coordonnée Y du sommet supérieur gauche
-    /// @return sy
     int Getsy();
-
-    /// @brief Retourne la longueur du côté du carré
-    /// @return cote
     int GetCote();
+
+    // Question 4
+    /// @brief Déplace le carré dans une direction cardinale
+    /// @param[in] direction 'n' (nord), 's' (sud), 'o' (ouest), 'e' (est)
+    /// @param[in] saut Nombre de pixels de déplacement
+    void Deplacer(char direction, int saut);
 };

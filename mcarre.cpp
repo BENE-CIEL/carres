@@ -16,8 +16,13 @@ int main() {
     c1.Setcote(50);
     c1.Afficher();
 
-    // Question 3 : Test des méthodes Get
+    // Question 3
     cout << "Verification Get -> sx=" << c1.Getsx() << ", sy=" << c1.Getsy() << ", cote=" << c1.GetCote() << endl;
+
+    // Question 4 : Test déplacement cardinal
+    c1.Deplacer('s', 15);
+    c1.Deplacer('e', 5);
+    c1.Afficher();
 
     return 0;
 }
