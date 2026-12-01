@@ -9,6 +9,12 @@
 using namespace std;
 
 int main() {
-    cout << "Programme de test CCarre" << endl;
+    // Question 2 : Test des méthodes Set et Afficher
+    CCarre c1;
+    c1.Setsx(10);
+    c1.Setsy(20);
+    c1.Setcote(50);
+    c1.Afficher();
+
     return 0;
 }
