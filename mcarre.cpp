@@ -19,9 +19,13 @@ int main() {
     // Question 3
     cout << "Verification Get -> sx=" << c1.Getsx() << ", sy=" << c1.Getsy() << ", cote=" << c1.GetCote() << endl;
 
-    // Question 4 : Test déplacement cardinal
+    // Question 4
     c1.Deplacer('s', 15);
     c1.Deplacer('e', 5);
+    c1.Afficher();
+
+    // Question 5 : Test surcharge Deplacer
+    c1.Deplacer(-10, 25);
     c1.Afficher();
 
     return 0;

@@ -24,8 +24,11 @@ public:
     int GetCote();
 
     // Question 4
-    /// @brief Déplace le carré dans une direction cardinale
-    /// @param[in] direction 'n' (nord), 's' (sud), 'o' (ouest), 'e' (est)
-    /// @param[in] saut Nombre de pixels de déplacement
     void Deplacer(char direction, int saut);
+
+    // Question 5
+    /// @brief Surcharge : déplace le carré selon un vecteur (dx, dy)
+    /// @param[in] dx Déplacement horizontal
+    /// @param[in] dy Déplacement vertical
+    void Deplacer(int dx, int dy);
 };

@@ -31,3 +31,9 @@ void CCarre::Deplacer(char direction, int saut) {
     case 'e': sx += saut; break;
     }
 }
+
+// Question 5
+void CCarre::Deplacer(int dx, int dy) {
+    sx += dx;
+    sy += dy;
+}
