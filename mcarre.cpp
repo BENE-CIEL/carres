@@ -38,12 +38,20 @@ int main() {
         tabCarres[i].Afficher();
     }
 
-    // Question 7 : Test constructeurs
+    // Question 7
     cout << "\n--- Test Constructeurs ---" << endl;
     CCarre cDefaut;
     CCarre cParam(100, 150, 80);
     cDefaut.Afficher();
     cParam.Afficher();
+
+    // Question 8 : Allocation dynamique sur le tas
+    cout << "\n--- Allocation dynamique (new / delete) ---" << endl;
+    CCarre* pCarre2 = new CCarre(30, 40, 60);
+    pCarre2->Afficher();
+    pCarre2->Deplacer('e', 20);
+    pCarre2->Afficher();
+    delete pCarre2;
 
     return 0;
 }
