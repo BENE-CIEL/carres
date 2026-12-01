@@ -12,6 +12,16 @@ private:
     int cote;
 
 public:
+    // Question 7
+    /// @brief Constructeur par défaut
+    CCarre();
+
+    /// @brief Constructeur paramétré
+    /// @param[in] sx1 Coordonnée X initiale
+    /// @param[in] sy1 Coordonnée Y initiale
+    /// @param[in] cote1 Longueur initiale du côté
+    CCarre(int sx1, int sy1, int cote1);
+
     // Question 2
     void Setsx(int sx1);
     void Setsy(int sy1);
@@ -27,8 +37,5 @@ public:
     void Deplacer(char direction, int saut);
 
     // Question 5
-    /// @brief Surcharge : déplace le carré selon un vecteur (dx, dy)
-    /// @param[in] dx Déplacement horizontal
-    /// @param[in] dy Déplacement vertical
     void Deplacer(int dx, int dy);
 };

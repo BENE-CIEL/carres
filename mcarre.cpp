@@ -28,7 +28,7 @@ int main() {
     c1.Deplacer(-10, 25);
     c1.Afficher();
 
-    // Question 6 : Tableau de 4 carrés
+    // Question 6
     cout << "\n--- Tableau de 4 carres ---" << endl;
     CCarre tabCarres[4];
     for (int i = 0; i < 4; i++) {
@@ -37,6 +37,13 @@ int main() {
         tabCarres[i].Setcote(10 + i * 5);
         tabCarres[i].Afficher();
     }
+
+    // Question 7 : Test constructeurs
+    cout << "\n--- Test Constructeurs ---" << endl;
+    CCarre cDefaut;
+    CCarre cParam(100, 150, 80);
+    cDefaut.Afficher();
+    cParam.Afficher();
 
     return 0;
 }

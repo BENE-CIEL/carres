@@ -8,6 +8,19 @@
 
 using namespace std;
 
+// Question 7
+CCarre::CCarre() {
+    sx = 0;
+    sy = 0;
+    cote = 10;
+}
+
+CCarre::CCarre(int sx1, int sy1, int cote1) {
+    sx = sx1;
+    sy = sy1;
+    cote = cote1;
+}
+
 // Question 2
 void CCarre::Setsx(int sx1) { sx = sx1; }
 void CCarre::Setsy(int sy1) { sy = sy1; }
